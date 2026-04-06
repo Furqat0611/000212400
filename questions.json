@@ -1,0 +1,209 @@
+{
+  "survey_title": "Academic Clothing Comfort and Focus During Long Sessions Questionnaire",
+  "survey_description": "This survey measures how academic clothing choices affect comfort and concentration during long study or exam sessions.",
+  "questions": [
+    {
+      "id": 1,
+      "text": "How comfortable do you feel in your typical study clothing after sitting for 2+ hours?",
+      "options": [
+        {"label": "Extremely comfortable — I forget I am wearing anything", "score": 0},
+        {"label": "Fairly comfortable — only slight discomfort", "score": 1},
+        {"label": "Neutral — neither comfortable nor uncomfortable", "score": 2},
+        {"label": "Somewhat uncomfortable — I keep adjusting", "score": 3},
+        {"label": "Very uncomfortable — it is distracting", "score": 4}
+      ]
+    },
+    {
+      "id": 2,
+      "text": "Does the fabric of your clothing cause irritation or itchiness during long academic sessions?",
+      "options": [
+        {"label": "Never — fabric feels smooth throughout", "score": 0},
+        {"label": "Rarely — only occasionally", "score": 1},
+        {"label": "Sometimes — I notice it mid-session", "score": 2},
+        {"label": "Often — it bothers me regularly", "score": 3},
+        {"label": "Always — constant irritation", "score": 4}
+      ]
+    },
+    {
+      "id": 3,
+      "text": "How well does your clothing support your ability to concentrate during lectures or exams?",
+      "options": [
+        {"label": "It greatly enhances my focus", "score": 0},
+        {"label": "It slightly helps my focus", "score": 1},
+        {"label": "No noticeable effect on focus", "score": 2},
+        {"label": "It slightly distracts me", "score": 3},
+        {"label": "It significantly hinders my focus", "score": 4}
+      ]
+    },
+    {
+      "id": 4,
+      "text": "How often do you feel too hot or overheated in your study clothing?",
+      "options": [
+        {"label": "Never — temperature feels ideal", "score": 0},
+        {"label": "Rarely — only in warm rooms", "score": 1},
+        {"label": "Sometimes — noticeably warm at times", "score": 2},
+        {"label": "Often — I frequently feel overheated", "score": 3},
+        {"label": "Always — I am constantly too warm", "score": 4}
+      ]
+    },
+    {
+      "id": 5,
+      "text": "How restricted does your clothing make you feel when seated for long periods?",
+      "options": [
+        {"label": "Not at all restricted — full freedom of movement", "score": 0},
+        {"label": "Slightly restricted but manageable", "score": 1},
+        {"label": "Moderately restricted", "score": 2},
+        {"label": "Quite restricted — affects posture", "score": 3},
+        {"label": "Extremely restricted — causes physical discomfort", "score": 4}
+      ]
+    },
+    {
+      "id": 6,
+      "text": "Do you feel mentally alert and prepared when you wear your academic clothing?",
+      "options": [
+        {"label": "Always — it puts me in study mode", "score": 0},
+        {"label": "Often — it helps somewhat", "score": 1},
+        {"label": "Sometimes — no strong effect", "score": 2},
+        {"label": "Rarely — it has little positive effect", "score": 3},
+        {"label": "Never — it has no impact or a negative one", "score": 4}
+      ]
+    },
+    {
+      "id": 7,
+      "text": "How often do you change your outfit specifically to improve focus or comfort before studying?",
+      "options": [
+        {"label": "Never — my clothes are always suitable", "score": 0},
+        {"label": "Rarely — only occasionally", "score": 1},
+        {"label": "Sometimes — a few times a week", "score": 2},
+        {"label": "Often — almost every study session", "score": 3},
+        {"label": "Always — every time before studying", "score": 4}
+      ]
+    },
+    {
+      "id": 8,
+      "text": "How does wearing tight or formal clothing affect your ability to remain seated and focused?",
+      "options": [
+        {"label": "No effect — I am perfectly comfortable", "score": 0},
+        {"label": "Minimal effect — very slight discomfort", "score": 1},
+        {"label": "Moderate effect — some distraction", "score": 2},
+        {"label": "Significant effect — I lose concentration", "score": 3},
+        {"label": "Severe effect — I cannot focus at all", "score": 4}
+      ]
+    },
+    {
+      "id": 9,
+      "text": "How often does your clothing cause you to feel self-conscious during academic activities?",
+      "options": [
+        {"label": "Never — I feel confident in my clothing", "score": 0},
+        {"label": "Rarely — only in certain situations", "score": 1},
+        {"label": "Sometimes — in group or public settings", "score": 2},
+        {"label": "Often — it affects my confidence", "score": 3},
+        {"label": "Always — I am constantly self-conscious", "score": 4}
+      ]
+    },
+    {
+      "id": 10,
+      "text": "How well does your footwear support your comfort during long academic sessions?",
+      "options": [
+        {"label": "Excellent support — no discomfort at all", "score": 0},
+        {"label": "Good support — minor discomfort occasionally", "score": 1},
+        {"label": "Average — neutral comfort level", "score": 2},
+        {"label": "Poor — frequent discomfort", "score": 3},
+        {"label": "Very poor — causes significant pain", "score": 4}
+      ]
+    },
+    {
+      "id": 11,
+      "text": "Does your clothing allow you to breathe comfortably and maintain good posture during study?",
+      "options": [
+        {"label": "Always — full comfort and posture support", "score": 0},
+        {"label": "Mostly — only slight restriction", "score": 1},
+        {"label": "Sometimes — occasional restriction", "score": 2},
+        {"label": "Rarely — frequent breathing or posture issues", "score": 3},
+        {"label": "Never — constant breathing and posture problems", "score": 4}
+      ]
+    },
+    {
+      "id": 12,
+      "text": "How much does the weight or heaviness of your clothing affect your energy levels during study?",
+      "options": [
+        {"label": "Not at all — clothing feels weightless", "score": 0},
+        {"label": "Very little — barely noticeable", "score": 1},
+        {"label": "Somewhat — I notice it after a while", "score": 2},
+        {"label": "Considerably — it drains my energy", "score": 3},
+        {"label": "Greatly — it makes me feel fatigued quickly", "score": 4}
+      ]
+    },
+    {
+      "id": 13,
+      "text": "How often do you feel the need to loosen or remove clothing items during a study session?",
+      "options": [
+        {"label": "Never — my clothing fits perfectly throughout", "score": 0},
+        {"label": "Rarely — very occasionally", "score": 1},
+        {"label": "Sometimes — once or twice per session", "score": 2},
+        {"label": "Often — multiple times per session", "score": 3},
+        {"label": "Always — constantly adjusting or removing items", "score": 4}
+      ]
+    },
+    {
+      "id": 14,
+      "text": "Does wearing comfortable academic clothing positively influence your motivation to study?",
+      "options": [
+        {"label": "Strongly yes — it significantly boosts my motivation", "score": 0},
+        {"label": "Somewhat yes — it helps a little", "score": 1},
+        {"label": "Neutral — no noticeable influence", "score": 2},
+        {"label": "Somewhat no — it slightly reduces motivation", "score": 3},
+        {"label": "Strongly no — it negatively affects my motivation", "score": 4}
+      ]
+    },
+    {
+      "id": 15,
+      "text": "Overall, how satisfied are you with your current academic clothing choices in terms of comfort and focus?",
+      "options": [
+        {"label": "Very satisfied — perfect balance of comfort and focus", "score": 0},
+        {"label": "Satisfied — mostly comfortable and focused", "score": 1},
+        {"label": "Neutral — adequate but not ideal", "score": 2},
+        {"label": "Dissatisfied — frequently uncomfortable", "score": 3},
+        {"label": "Very dissatisfied — poor clothing choice impacts study greatly", "score": 4}
+      ]
+    }
+  ],
+  "psychological_states": [
+    {
+      "min": 0,  "max": 10,
+      "label": "Excellent Clothing Comfort",
+      "color": "#2ecc71",
+      "description": "Your academic clothing is perfectly suited for long study sessions. Your comfort and focus levels are optimal, and your outfit actively supports your academic performance. No changes required."
+    },
+    {
+      "min": 11, "max": 20,
+      "label": "Good Comfort and Focus",
+      "color": "#27ae60",
+      "description": "Your clothing generally supports your academic focus well. Minor improvements could enhance comfort further, but overall you are in a strong position to perform well during long sessions."
+    },
+    {
+      "min": 21, "max": 30,
+      "label": "Moderate Comfort",
+      "color": "#f39c12",
+      "description": "Your clothing provides acceptable comfort but there are noticeable areas for improvement. Consider choosing looser, more breathable fabrics to better support extended study sessions."
+    },
+    {
+      "min": 31, "max": 40,
+      "label": "Low Comfort — Attention Needed",
+      "color": "#e67e22",
+      "description": "Your clothing choices are having a measurable negative impact on your focus and comfort. It is recommended to review your wardrobe and opt for more ergonomic and breathable options for studying."
+    },
+    {
+      "min": 41, "max": 50,
+      "label": "Poor Comfort — Significant Impact",
+      "color": "#e74c3c",
+      "description": "Your academic clothing is significantly hindering your ability to concentrate and remain comfortable during long sessions. Immediate changes to your clothing choices are strongly advised."
+    },
+    {
+      "min": 51, "max": 60,
+      "label": "Very Poor Comfort — Seek Guidance",
+      "color": "#c0392b",
+      "description": "Your current clothing is severely impacting your academic focus and physical comfort. Consider consulting a wellness advisor and making urgent changes to your study wardrobe as soon as possible."
+    }
+  ]
+}
